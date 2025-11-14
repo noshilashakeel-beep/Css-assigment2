@@ -1,0 +1,32 @@
+/*outer box background*/
+.box{
+  background-color: grey;
+  
+}
+/*first heading*/
+h2{
+  background-color: pink;
+  color: darkred;
+}
+.intro{
+  color: #000;
+}
+.menu{
+  background-color: lightgreen;
+  display: inline-block;
+  margin: 3px;
+  padding: 4px;
+  
+  
+}
+
+.inner{
+  background-color: sandybrown;
+color: brown;
+  
+}
+.footer{
+  color: gray;
+  
+  
+}
